@@ -7,6 +7,21 @@
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
+<nav class="navbar">
+  <div class="logo">Anushka Kale</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+</nav>
 
   <!-- Animated Blockchain Background -->
   <canvas id="bg"></canvas>
@@ -30,8 +45,8 @@
       </div>
 
       <div class="hero-img">
-       <img src="https://www.imghippo.com/i/bfsr5234qeQ.jpg" alt="">
-        <div class="blob blob1"></div>
+       <img src="images/profile.jpg" alt="profile-img">
+        <div class="blob blob1"> <img class="profile-img" src="images/profile.jpg" alt=""></div>
         <div class="blob blob2"></div>
 
       </div>
@@ -39,13 +54,17 @@
 
     <!-- About -->
     <section id="about" class="glass">
-      <h2>About Me</h2>
+      <div class="about content">
+        <h2>About Me</h2>
       <p>
        I’m Anushka Kale, a Full-Stack Developer passionate about building futuristic and interactive web applications.
         Skilled in React, Node.js, and blockchain basics,
         I focus on creating clean, scalable,
         and visually engaging projects.
       </p>
+
+      </div>
+    
     </section>
 
     <!-- Skills -->
@@ -76,6 +95,39 @@
       </p>
       <a href="./doctor-record/index.html" target="_blank">View Project</a>
     </div>
+
+
+    <!-- Signup Project -->
+<div class="project-card">
+  <h3>Signup Page</h3>
+  <p>Simple signup page using JavaScript alert functions.</p>
+  <a href="./signup/index.html" target="_blank">View Project</a>
+</div>
+
+<!-- Login Project -->
+<div class="project-card">
+  <h3>Login Page</h3>
+  <p>User details display using DOM manipulation.</p>
+  <a href="./login/index.html" target="_blank">View Project</a>
+</div>
+
+<!-- Calculator Project -->
+<div class="project-card">
+  <h3>Calculator App</h3>
+  <p>Basic calculator using JavaScript arithmetic operations.</p>
+  <a href="./calculator/index.html" target="_blank">View Project</a>
+</div>
+
+<!-- E-Commerce Website -->
+<div class="project-card">
+  <h3>E-Commerce Website</h3>
+  <p>
+    A complete shopping website with login, signup, cart,
+    and dynamic product rendering using JavaScript.
+  </p>
+  <a href="./ecommerce/index.html" target="_blank">View Project</a>
+</div>
+
 
   </div>
 </section>
